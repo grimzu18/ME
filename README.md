@@ -1,6 +1,6 @@
 ### Guillermo Fernández Benítez — AI Product & Solutions Analyst
 
-Bridging product, AI governance (EU AI Act / CAMIA), and applied agent systems (RAG, evaluations, HITL guardrails).
+Bridging product, AI governance (EU AI Act), and applied agent systems (RAG, evaluations, HITL guardrails).
 
 #### Selected Systems *(repositories kept private due to personal data; happy to walk through architecture & tests live)*
 
